@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demon Fighter</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="stage">
+    <!-- Landscape: constrains content to center 1920×1080 (16:9); edges are black -->
+    <div class="content-frame">
+    <!-- Red background: always visible behind video so fade-out reveals it -->
+    <div class="red-bg-layer" aria-hidden="true">
+      <img class="bg-image" src="5-BG.png" alt="" aria-hidden="true">
+    </div>
+
+    <!-- Phase 1: Video -->
+    <div class="video-phase" id="videoPhase">
+      <div class="video-container">
+        <video id="heroVideo" playsinline muted autoplay>
+          <source src="WEBSITE video.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+
+    <!-- Phase 2: Crypts + text over 5-BG (red bg in red-bg-layer) -->
+    <div class="post-video-phase" id="postVideoPhase" aria-hidden="true">
+      <img class="text-image" src="5-TEXT.png" alt="Fight Your Demons - Demon Fighter" aria-hidden="true">
+      <div class="crypts-row">
+        <a class="crypt crypt-left" href="https://discord.gg/XFhY4TF9" target="_blank" rel="noopener noreferrer" aria-label="Join our Discord">
+          <img class="crypt-dark" src="5-crypt left dark.png" alt="Caverns of Blood" aria-hidden="true">
+          <img class="crypt-light" src="5-crypt left.png" alt="Caverns of Blood" aria-hidden="true">
+        </a>
+        <a class="crypt crypt-mid" href="https://discord.gg/XFhY4TF9" target="_blank" rel="noopener noreferrer" aria-label="Join our Discord">
+          <img class="crypt-dark" src="5-crypt mid dark.png" alt="Labyrinths of Pain" aria-hidden="true">
+          <img class="crypt-light" src="5-crypt mid.png" alt="Labyrinths of Pain" aria-hidden="true">
+        </a>
+        <a class="crypt crypt-right" href="https://discord.gg/XFhY4TF9" target="_blank" rel="noopener noreferrer" aria-label="Join our Discord">
+          <img class="crypt-dark" src="5-crypt right dark.png" alt="Abyss of Agony" aria-hidden="true">
+          <img class="crypt-light" src="5-crypt right.png" alt="Abyss of Agony" aria-hidden="true">
+        </a>
+      </div>
+    </div>
+
+    <!-- Top overlay: always on top of all website elements -->
+    <div class="top-overlay" aria-hidden="true">
+      <img class="overlay-image" src="0-bg.png" alt="" aria-hidden="true">
+    </div>
+
+    <!-- Center frame (1920×1080 / 16:9) - Discord in bottom right of frame -->
+    <div class="center-frame">
+      <a class="discord-link" href="https://discord.gg/XFhY4TF9" target="_blank" rel="noopener noreferrer" aria-label="Join our Discord">
+        <img src="Discord.png" alt="Discord" aria-hidden="true">
+      </a>
+    </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
