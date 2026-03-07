@@ -46,6 +46,8 @@ html, body {
     width: 100vw;
     left: 0;
     transform: none;
+    height: 100vh;
+    height: 100dvh; /* fits visible area on mobile (avoids address-bar overflow) */
   }
 }
 
@@ -99,6 +101,16 @@ html, body {
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+
+/* Portrait: use dvh so video fits visible area (no bottom cut-off); fill height, crop sides */
+@media (orientation: portrait) {
+  .video-container {
+    height: 100vh;
+    height: 100dvh;
+    width: 177.78vh;
+    width: 177.78dvh; /* 16:9 with dvh height */
+  }
 }
 
 /* ========== Top overlay (0-bg.png: always top layer, landscape only) ========== */
