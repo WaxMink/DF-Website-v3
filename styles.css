@@ -110,6 +110,7 @@ html, body {
     height: 100dvh;
     width: 177.78vh;
     width: 177.78dvh; /* 16:9 with dvh height */
+    transform: scale(1.02); /* slight overlap to hide sub-pixel gaps at top/bottom */
   }
 }
 
