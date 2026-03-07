@@ -101,13 +101,6 @@ html, body {
   object-fit: cover;
 }
 
-/* Portrait: shrink video by 25% so it fits better on phones */
-@media (orientation: portrait) {
-  .video-container {
-    transform: scale(0.75);
-  }
-}
-
 /* ========== Top overlay (0-bg.png: always top layer, landscape only) ========== */
 .top-overlay {
   position: absolute;
