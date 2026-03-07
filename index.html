@@ -7,7 +7,10 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="stage">
+  <!-- Loading overlay: hides everything until assets are ready -->
+  <div class="loading-overlay" id="loadingOverlay"></div>
+
+  <div class="stage" id="stage" aria-hidden="true">
     <!-- Landscape: constrains content to center 1920×1080 (16:9); edges are black -->
     <div class="content-frame">
     <!-- Red background: always visible behind video so fade-out reveals it -->
